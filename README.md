@@ -7,3 +7,4 @@ Step-by-step guides to signing up for and using AI tools like Grok, Claude, and 
 - [Google Antigravity 2026: Sign Up, Install & Account Safety Guide](google-antigravity-guide-2026.md)
 - [Gemini Advanced Payment Failed: How to Fix It](https://github.com/marklinaccount/AI-Tool-Guides/blob/main/gemini-advanced-payment-failed.md)
 - [How to Set Up a ChatGPT Proxy in 2027: Step-by-Step Guide](https://github.com/marklinaccount/AI-Tool-Guides/blob/main/how-to-set-up-chatgpt-proxy-2027.md)
+- [How to Create a ChatGPT Account in 2027: Registration & Verification Guide](https://github.com/marklinaccount/AI-Tool-Guides/blob/main/how-to-create-a-chatgpt-account-2027.md)
